@@ -1,0 +1,5 @@
+.DS_Store
+Thumbs.db
+*.log
+calories-backup-*.json
+kibble-backup-*.json
