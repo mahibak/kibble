@@ -1,5 +1,5 @@
 /* Offline shell. Bump CACHE to force clients onto a new version. */
-var CACHE = "cal-v1";
+var CACHE = "cal-v2";
 var ASSETS = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png"];
 
 self.addEventListener("install", function(e){
